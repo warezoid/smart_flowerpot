@@ -88,15 +88,13 @@ This document is overview of progress and TODOs on smart flowerpot project.
 
 - BOTTOM vent:
     - *TODOs*:
-        - Test new circuit on breadboard.
         - Build second vent and try setup with two vents.
+        - Debug new breadboard circuit.
 
 
 
 ## ESP32 / DRIVER / 00
-- Check driver schematics with real circuit and update it if needed.
 - Check CAD files if they are same as reality.
-
 - Do some last testing of circuit before epoxy cover.
 - Cover circuit in epoxy resin to prevent shorts and add some protection.
 
