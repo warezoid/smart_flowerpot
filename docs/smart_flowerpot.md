@@ -88,8 +88,10 @@ This document is overview of progress and TODOs on smart flowerpot project.
 
 - BOTTOM vent:
     - *TODOs*:
+        - Debug breadboard circuit:
+            - Try to debug motor driver part of ciruit.
+            - Connect vent test stand to circuit and try it with real hardware.
         - Build second vent and try setup with two vents.
-        - Debug new breadboard circuit.
 
 
 
