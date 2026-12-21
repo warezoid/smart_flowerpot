@@ -47,8 +47,6 @@ This document is overview of progress and TODOs on smart flowerpot project.
 ## To buy
 - Flower vent:
     - MOTOR DRIVERS: https://botland.cz/ovladace-motoru-moduly/22594-mp6550-jednokanalovy-ovladac-motoru-22v-17a-pololu-4733.html
-    - RELAYS: https://www.tme.eu/cz/details/rm84-2022-35-1012/elektromagneticka-rele-miniaturni/relpol/
-    - REZISTORS: https://www.hadex.cz/p/h537g-680r-0207-rezistor-0-25w-metaloxid-1-baleni-100ks?searchLogID=4253921
 
 
 
@@ -89,9 +87,12 @@ This document is overview of progress and TODOs on smart flowerpot project.
 - BOTTOM vent:
     - *TODOs*:
         - Debug breadboard circuit:
-            - Try to debug motor driver part of ciruit.
             - Connect vent test stand to circuit and try it with real hardware.
         - Build second vent and try setup with two vents.
+            - Print parts for bottom vent.
+            - Add them to the test stand assembly.
+            - Cut screw rods into shorter pieces.
+            - Add electronics - LIMIT SWITCHES and MOTOR.
 
 
 

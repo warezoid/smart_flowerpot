@@ -155,7 +155,7 @@ void bottom_vent_fsm(bottom_vent_dataset_t *vent_sys){
         case 3:
             if(vent_sys->io_byte & 0x20){
                 vent_sys->action_start_tick = xTaskGetTickCount();
-                gpio_set_level(OUT_BOTTOM_VENT_MPR1, 1);
+                gpio_set_level(OUT_BOTTOM_VENT_MPR2, 1);
                 
                 uint8_t dir_byte = (vent_sys->ctrl_byte & 0x30) >> 4;
                 if(dir_byte == 1){
@@ -166,6 +166,8 @@ void bottom_vent_fsm(bottom_vent_dataset_t *vent_sys){
                     gpio_set_level(OUT_BOTTOM_VENT_DIR1, 0);
                     gpio_set_level(OUT_BOTTOM_VENT_DIR2, 1);
                 }
+
+                gpio_set_level(OUT_BOTTOM_VENT_EN1, 1);
 
                 vent_sys->ctrl_byte = (vent_sys->ctrl_byte & 0xF0) | 0x04;
             }

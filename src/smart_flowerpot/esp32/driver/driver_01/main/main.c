@@ -23,7 +23,7 @@ void app_main(void){
             }
         }
 
-        vTaskDelay(pdMS_TO_TICKS(200));
+        vTaskDelay(pdMS_TO_TICKS(100));
         //vTaskDelay(pdMS_TO_TICKS(1));
     }
 }
