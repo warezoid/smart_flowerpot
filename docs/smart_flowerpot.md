@@ -86,8 +86,8 @@ This document is overview of progress and TODOs on smart flowerpot project.
 
 - BOTTOM vent:
     - *TODOs*:
-        - Debug breadboard circuit:
-            - Connect vent test stand to circuit and try it with real hardware.
+        - Think about checking state of limit switch before starting movement.
+
         - Build second vent and try setup with two vents.
             - Print parts for bottom vent.
             - Add them to the test stand assembly.
